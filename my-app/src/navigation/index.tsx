@@ -13,13 +13,16 @@ import { Profile } from './screens/Profile';
 import { Settings } from './screens/Settings';
 import { Updates } from './screens/Updates';
 import { NotFound } from './screens/NotFound';
+import { HomeScreenWithDrawer } from './screens/Drawer';
 
 const HomeTabs = createBottomTabNavigator({
   screens: {
     Home: {
-      screen: Home,
+      // screen: Home,
+      screen: HomeScreenWithDrawer,
       options: {
         title: 'Feed',
+        headerShown: false,
         tabBarIcon: ({ color, size }) => (
           <Image
             source={newspaper}
